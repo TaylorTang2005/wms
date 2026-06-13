@@ -1,7 +1,7 @@
 // ================= 配置区域 =================
 // ⚠️ 必须修改这里！填入你的 Supabase 信息
-const SUPABASE_URL = 'https://oolqaprvhxkplywexuwg.supabase.co';
-const SUPABASE_KEY = 'sb_publishable_dISN4q5YmuuWyapmlrI2FA_IOMZWgst';
+const SUPABASE_URL = 'https://rwtcagemlfwbuesgqelb.supabase.co';
+const SUPABASE_KEY = 'sb_publishable_63jKDw7ENtxFTj44-rNuNg_xwl6k2Wv';
 // ===========================================
 
 // 初始化 Supabase
